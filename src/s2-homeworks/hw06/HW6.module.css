@@ -1,4 +1,12 @@
 
+#hw6 > div:first-child {
+    margin: 0 56px;
+    padding: 70px 0 14px;
+    font-size: 26px;
+    border-bottom: 1px solid #d5d5d5;
+    box-sizing: border-box;
+}
+
 .buttonsContainer {
     display: flex;
     align-items: center;
@@ -9,6 +17,24 @@
 .editableSpanContainer {
     display: flex;
     align-items: center;
-    margin: 32px 56px 0;
+    margin: 44px 56px 0;
 }
 
+/* Размеры кнопок только для HW6 */
+#hw6-save,
+#hw6-restore {
+    min-width: 93px;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+/* Вторая кнопка по макету */
+#hw6-restore {
+    background-color: #ffffff;
+    color: #0066cc;
+    border: 1px solid #0066cc;
+}
+
+#hw6-restore:hover {
+    background-color: #f0f7ff;
+}

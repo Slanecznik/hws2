@@ -6,14 +6,14 @@
 }
 
 .span {
-    color: #0080d7;
+    color: #1685d9;
     font-size: 18px;
     cursor: pointer;
 }
 
 .input {
     width: 220px;
-    height: 48px;
+    height: 50px;
     padding: 0 16px;
     box-sizing: border-box;
     border: 1px solid #d5d5d5;
