@@ -1,5 +1,4 @@
-
-#hw6 > div:first-child {
+:global(#hw6) > div:first-child {
     margin: 0 56px;
     padding: 70px 0 14px;
     font-size: 26px;
@@ -21,20 +20,20 @@
 }
 
 /* Размеры кнопок только для HW6 */
-#hw6-save,
-#hw6-restore {
+:global(#hw6-save),
+:global(#hw6-restore) {
     min-width: 93px;
     padding: 8px 12px;
     font-size: 14px;
 }
 
 /* Вторая кнопка по макету */
-#hw6-restore {
+:global(#hw6-restore) {
     background-color: #ffffff;
     color: #0066cc;
     border: 1px solid #0066cc;
 }
 
-#hw6-restore:hover {
+:global(#hw6-restore):hover {
     background-color: #f0f7ff;
 }

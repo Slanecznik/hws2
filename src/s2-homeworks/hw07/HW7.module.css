@@ -1,2 +1,13 @@
+:global(#hw7) > div:first-child {
+    margin: 0;
+    padding: 26px 56px 14px;
+    border-bottom: 1px solid #d5d5d5;
+    box-sizing: border-box;
+}
+
 .container {
+    display: flex;
+    align-items: flex-start;
+    gap: 100px;
+    margin: 26px 56px 0;
 }
