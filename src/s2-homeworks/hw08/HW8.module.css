@@ -1,23 +1,62 @@
+/* Заголовок HW8 — по аналогии с HW7 */
+#hw8 > div:first-child {
+    margin: 0 56px;
+    padding: 26px 0 14px;
+    border-bottom: 1px solid #d5d5d5;
+    box-sizing: border-box;
+}
 .item {
+    border-bottom: 1px solid #eeeeee;
+    height: 28px;
 }
 
 .item:last-of-type {
+    border-bottom: none;
 }
 
 .users {
+    width: 450px;
+    border-collapse: collapse;
+    font-size: 14px;
+    text-align: left;
 }
 
 .buttonsContainer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
 }
 
 .container {
+    margin: 24px 56px;
 }
 
 .thead {
+    background-color: #e5e5e5;
+    font-weight: bold;
+    height: 28px;
 }
 
 .nameCol {
+    width: 300px;
+    padding-left: 8px;
 }
 
 .ageCol {
+    width: 150px;
+    padding-left: 8px;
+}
+/* Неактивные кнопки — белый фон и синяя рамка */
+#hw8-button-down,
+#hw8-button-18 {
+    background-color: #ffffff;
+    color: #0066cc;
+    border: 1px solid #0066cc;
+}
+
+/* Эффект при наведении */
+#hw8-button-down:hover,
+#hw8-button-18:hover {
+    background-color: #f0f7ff;
 }
