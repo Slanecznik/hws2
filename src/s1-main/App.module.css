@@ -2,10 +2,21 @@
     --header_height: 60px;
 }
 
+/* Общая рабочая область домашнего задания */
 .hw {
-
+    padding: 0 30px;
+    box-sizing: border-box;
 }
 
+/* Заголовок домашнего задания */
 .hwTitle {
+    padding: 20px 30px 10px 56px;
 
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+
+    border-bottom: 1px solid #dddddd;
+    box-sizing: border-box;
 }

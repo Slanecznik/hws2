@@ -1,9 +1,12 @@
+/* Контейнер кнопок фильтрации */
 .buttonContainer {
     display: flex;
-    gap: 24px;
-    margin-bottom: 32px;
+    align-items: center;
+    gap: 12px;
+    margin: 0 30px 24px;
 }
 
+/* Цвета фильтров */
 .all {
     --color: #06c;
 }
@@ -20,8 +23,26 @@
     --color: #cc9c00;
 }
 
+/* Порядок кнопок фильтрации */
+.button.all {
+    order: 1;
+}
+
+.button.low {
+    order: 2;
+}
+
+.button.high {
+    order: 3;
+}
+
+.button.middle {
+    order: 4;
+}
+
+/* Общий стиль кнопок */
 .button {
-    padding: 5px 15px;
+    padding: 3px 12px;
 
     background: transparent;
     color: var(--color);
@@ -32,24 +53,28 @@
 
     font-family: 'Montserrat', sans-serif;
     font-weight: 600;
-    font-size: 14px;
-    line-height: 20px;
+    font-size: 12px;
+    line-height: 18px;
     cursor: pointer;
 }
 
+/* Нажатие на кнопку */
 .button:active {
     background: var(--color);
     color: white;
 }
 
+/* Активный фильтр */
 .active {
     background: var(--color);
     color: white;
 }
 
+/* Контейнер карточек */
 .affairs {
     display: flex;
-    gap: 17px;
+    gap: 10px 14px;
     flex-wrap: wrap;
-    max-width: 450px;
+    max-width: 340px;
+    margin: 0 30px;
 }

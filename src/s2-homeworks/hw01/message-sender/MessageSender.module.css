@@ -1,13 +1,11 @@
-/* Контейнер поля ввода и кнопки */
 .sendForm {
     display: flex;
     align-items: center;
     gap: 20px;
     width: calc(100% - 60px);
-    margin: 40px 30px 16px;
+    margin: 30px 30px 16px;
 }
 
-/* Поле ввода сообщения */
 .textarea {
     flex: 1;
     min-width: 0;
@@ -25,14 +23,12 @@
     font-size: 12px;
 }
 
-/* Поле ввода при нажатии */
 .textarea:focus {
     border-color: #c5d5e5;
 }
 
-/* Кнопка отправки */
 .button {
-    width: 100px;
+    width: 90px;
     height: 40px;
     flex-shrink: 0;
 
@@ -46,12 +42,10 @@
     cursor: pointer;
 }
 
-/* Наведение на кнопку */
 .button:hover {
     background-color: #005bb5;
 }
 
-/* Нажатие на кнопку */
 .button:active {
     background-color: #004f9e;
 }
