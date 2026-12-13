@@ -1,31 +1,57 @@
+/* Контейнер поля ввода и кнопки */
 .sendForm {
     display: flex;
     align-items: center;
-    gap: 10px;
-    margin-top: 30px;
+    gap: 20px;
+    width: calc(100% - 60px);
+    margin: 40px 30px 16px;
 }
 
+/* Поле ввода сообщения */
 .textarea {
-    width: 300px;
-    min-height: 40px;
-    padding: 8px;
-    resize: none;
+    flex: 1;
+    min-width: 0;
+    height: 40px;
+    padding: 10px 15px;
     box-sizing: border-box;
+    resize: none;
+
+    border: 1px solid #e5e5e5;
+    border-radius: 20px;
+    outline: none;
+
+    background-color: #f7f8fa;
+    font-family: inherit;
+    font-size: 12px;
 }
 
+/* Поле ввода при нажатии */
+.textarea:focus {
+    border-color: #c5d5e5;
+}
+
+/* Кнопка отправки */
 .button {
-    padding: 10px 20px;
+    width: 100px;
+    height: 40px;
+    flex-shrink: 0;
+
     border: none;
-    border-radius: 5px;
-    background-color: #0075d1;
-    color: white;
+    border-radius: 20px;
+
+    background-color: #0066cc;
+    color: #ffffff;
+
+    font-size: 12px;
     cursor: pointer;
 }
 
+/* Наведение на кнопку */
 .button:hover {
-    background-color: #0065b3;
+    background-color: #005bb5;
 }
 
+/* Нажатие на кнопку */
 .button:active {
-    transform: scale(0.98);
+    background-color: #004f9e;
 }

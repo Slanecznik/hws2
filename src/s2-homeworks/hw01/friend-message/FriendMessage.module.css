@@ -1,16 +1,20 @@
+/* Контейнер сообщения друга */
 .friendMessage {
     display: flex;
     flex-direction: column;
     align-items: flex-end;
-    margin: 40px 0;
+    margin: 20px 30px;
 }
 
+/* Аватар и текст: зеркальное расположение */
 .friendImageAndText {
     display: flex;
     flex-direction: row-reverse;
     align-items: center;
+    gap: 10px;
 }
 
+/* Аватар друга */
 .friendImageAndText img {
     width: 50px;
     height: 50px;
@@ -18,28 +22,32 @@
     object-fit: cover;
 }
 
+/* Облачко сообщения */
 .friendText {
-    margin-right: 10px;
     padding: 10px 15px;
     background-color: #0075d1;
     color: white;
     border-radius: 10px;
 }
 
+/* Имя друга */
 .friendName {
     font-weight: bold;
     margin-bottom: 5px;
     text-align: right;
 }
 
+/* Текст сообщения */
 .friendMessageText {
     margin: 0;
     font-family: inherit;
     white-space: pre-wrap;
+    overflow-wrap: anywhere;
 }
 
+/* Время отправки */
 .friendTime {
-    margin-right: 10px;
+    margin-right: 60px;
     margin-top: 3px;
     font-size: 10px;
 }
