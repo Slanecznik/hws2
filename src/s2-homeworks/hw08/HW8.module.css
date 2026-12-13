@@ -63,3 +63,11 @@
 :global(#hw8-button-18):hover {
     background-color: #f0f7ff;
 }
+
+.buttonsContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
