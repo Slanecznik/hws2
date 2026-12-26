@@ -1,14 +1,28 @@
+
 .buttonsContainer {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 40px;
 }
 
 .clock {
+    margin: 24px 12px;
 }
 
 .watch {
+    font-size: 24px;
+    line-height: 1.5;
+    color: #333333;
 }
 
 .watch strong {
+    font-weight: 700;
 }
 
 .more {
+    margin-top: 12px;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #999999;
 }
