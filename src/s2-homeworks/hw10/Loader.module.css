@@ -1,18 +1,44 @@
-
 .loader {
-    width: 40px;
-    height: 40px;
-    border: 4px solid #d3d3d3;
-    border-top: 4px solid #3498db;
+    width: 100px;
+    height: 100px;
+
+    background: conic-gradient(
+            from -40deg,
+            #6735e8,
+            #8960ed 90deg,
+            #c5b5f5 200deg,
+            #f2efff 270deg,
+            transparent 310deg
+    );
+
     border-radius: 50%;
+
+    -webkit-mask: radial-gradient(
+            farthest-side,
+            transparent calc(100% - 9px),
+            #000 calc(100% - 8px)
+    );
+
+    mask: radial-gradient(
+            farthest-side,
+            transparent calc(100% - 9px),
+            #000 calc(100% - 8px)
+    );
+
     animation: spin 1s linear infinite;
 }
 
-@keyframes spin {
-    from {
-        transform: rotate(0deg);
-    }
+:global(#hw10-button-start-loading) {
+    margin-top: 44px;
+    margin-left: 28px;
+}
 
+:global(#hw10-loading) {
+    padding-top: 44px;
+    padding-left: 28px;
+}
+
+@keyframes spin {
     to {
         transform: rotate(360deg);
     }
