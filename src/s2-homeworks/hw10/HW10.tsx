@@ -20,10 +20,12 @@ const HW10 = () => {
         state => state.loading.isLoading
     )
 
-    const setLoading = () => { // пишет студент // показать крутилку на 1,5 секунд
-        // dispatch
+    const setLoading = () => {
+        dispatch(loadingAC(true))
 
-        // setTimeout
+        setTimeout(() => {
+            dispatch(loadingAC(false))
+        }, 1500)
     }
 
     return (
